@@ -30,6 +30,6 @@ The AGNTCY ecosystem, through Directory and OASF, focuses on distributed discove
 
 Wish to share that rather than viewing these efforts as competing approaches, we see an opportunity to identify common interfaces, reusable schemas and practical interoperability pathways across the ecosystem.
 
-We would be very happy to engage with the respective maintainers in a joint technical discussion, particularly around OASF, ARD, registry interoperability and federation. 
+We would be very happy to engage with the respective maintainers in a joint technical discussion, particularly around OASF, ARD, registry interoperability and federation. We look forward to exploring these opportunities for collaboration and advancing interoperability across the broader agentic ecosystem.
 
 
