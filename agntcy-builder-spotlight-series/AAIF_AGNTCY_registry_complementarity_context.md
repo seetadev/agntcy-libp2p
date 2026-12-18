@@ -18,22 +18,18 @@ We wish to acknowledge the areas of adjacency clearly while distinguishing our f
 
 Hi Manik,
 
-Thanks for highlighting these proposals. We've taken a look at #29, #59 and #75, and see them as addressing complementary aspects of the broader agentic discovery and registry ecosystem.
+We appreciate you sharing your feedback and thoughts on these proposals. Thanks for bringing them to our attention. We have taken a closer look at #29, #59 and #75, and see them as addressing complementary aspects of the broader agentic discovery and registry ecosystem.
 
-From AGNTCY's perspective:
+We would like to share a few thoughts on how each of these efforts could complement the AGNTCY ecosystem:
 
-- **MCP Gateway Registry (#29):** Focuses on enterprise MCP/A2A access, gateway capabilities, security, policy enforcement and registry federation. AGNTCY Directory could complement this through distributed discovery and standardized resource descriptions.
+- **MCP Gateway Registry (#29):** Focuses on enterprise MCP/A2A access, gateway capabilities, security, policy enforcement and registry federation. The AGNTCY Directory could complement this through distributed discovery and standardized resource descriptions.
 - **Agentic Resource Registry (#59):** Focuses on managing the lifecycle of agentic resources, including versioning, distribution across agent harnesses and usage insights. There are interesting opportunities to align resource descriptions and discovery while keeping these responsibilities distinct.
 - **ai-registry (#75):** Its focus on an open registry specification and interoperable artifact metadata is particularly interesting. We would welcome exploring how its metadata model could align with OASF and existing discovery standards.
 
-AGNTCY's Directory and OASF focus on distributed discovery and interoperable descriptions of agents, MCP servers, skills and other capabilities, alongside complementary infrastructure for identity, secure communication and observability.
+The AGNTCY ecosystem, through Directory and OASF, focuses on distributed discovery and interoperable descriptions of agents, MCP servers, skills and other capabilities. This is complemented by infrastructure for identity, secure communication and observability.
 
-Rather than viewing these efforts as competing approaches, we believe there is an opportunity to identify common interfaces, reusable schemas and interoperability pathways across them.
+Wish to share that rather than viewing these efforts as competing approaches, we see an opportunity to identify common interfaces, reusable schemas and practical interoperability pathways across the ecosystem.
 
-We would be very happy to engage with the respective maintainers on a joint technical discussion, particularly around OASF, ARD, registry interoperability and federation.
+We would be very happy to engage with the respective maintainers in a joint technical discussion, particularly around OASF, ARD, registry interoperability and federation.
 
-Our goal is to help strengthen the overall AAIF ecosystem, encourage reuse, and make it easier for these projects to work together.
-
-Thanks again for bringing this up!
-
-
+Looking forward to continuing the conversation.
