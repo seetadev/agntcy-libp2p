@@ -14,7 +14,7 @@ We wish to acknowledge the areas of adjacency clearly while distinguishing our f
 
 
 
-## 1. Proposed GitHub comment (Markdown)
+### Proposed GitHub comment (Markdown)
 
 Hi Manik,
 
