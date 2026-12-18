@@ -12,8 +12,6 @@ The key message is that AGNTCY is not seeking to duplicate, displace, or compete
 
 The response should acknowledge the areas of adjacency clearly while distinguishing the projects' respective responsibilities. It should also invite direct technical engagement with the relevant maintainers rather than imply that alignment or integration has already been agreed.
 
-**Perspective note:** The proposed reply below is framed as an AGNTCY response. Any separate observation about libp2p should be clearly attributed to libp2p as an independent AAIF Associate Member—not presented as a commitment or official position on behalf of AGNTCY.
-
 ---
 
 ## 1. Proposed GitHub comment (Markdown)
