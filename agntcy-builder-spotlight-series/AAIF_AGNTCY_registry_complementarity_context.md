@@ -11,7 +11,8 @@ This note captures a proposed response to a question raised by AAIF representati
 The key message is that AGNTCY is not seeking to duplicate, displace, or compete with these projects at the level of their specific modules. The proposals address related parts of a broader agentic ecosystem, and there are opportunities for them to complement one another through shared interfaces, reusable metadata, common schemas, discovery, and interoperability.
 
 We wish to acknowledge the areas of adjacency clearly while distinguishing our framework offerings. 
----
+
+
 
 ## 1. Proposed GitHub comment (Markdown)
 
